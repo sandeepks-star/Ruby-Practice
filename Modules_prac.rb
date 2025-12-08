@@ -21,12 +21,12 @@ end
 
 class Modules_prac
   include Greet
-  extend Math_module
+  include Math_module
 end
 
 obj = Modules_prac.new
 obj.evening
 obj.morning
 obj.afternoon
-result = Modules_prac.add(2,3)
+result = obj.add(2,3)
 puts "The sum is #{result}"
