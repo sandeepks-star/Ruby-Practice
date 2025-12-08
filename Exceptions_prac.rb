@@ -30,7 +30,7 @@ class Exceptions_prac
   end
 =end
 
-  def self.validate_age(age)
+=begin  def self.validate_age(age)
     if age<0
       rescue ArgumentError => e
         puts "Invalid age:: #{e.message}"
@@ -41,7 +41,7 @@ class Exceptions_prac
     else
       puts "The age is legal"
     end
-  end
+  end=end
 
 
 
